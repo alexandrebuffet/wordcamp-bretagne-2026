@@ -8,5 +8,8 @@
   },
   "devDependencies": {
     "@wordpress/scripts": "^30.8.1"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.0"
   }
 }
