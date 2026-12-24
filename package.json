@@ -7,7 +7,7 @@
     "start": "wp-scripts start"
   },
   "devDependencies": {
-    "@wordpress/scripts": "^30.8.1"
+    "@wordpress/scripts": "^38.0.1"
   },
   "overrides": {
     "websocket-driver": "^0.8.0"
